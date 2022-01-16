@@ -7,3 +7,4 @@
 | [Building Footprints](https://github.com/Microsoft/USBuildingFootprints) | Download | Nationwide building footprint geometries|
 | [Uber Movement](https://movement.uber.com/?lang=en-US) | Download | Aggregate O/D trajectory data from rides on Uber |
 | [Migrant Deaths](https://missingmigrants.iom.int/data) | Download | Incidents involving migrants, including refugees and asylum-seekers, who have died or gone missing in the process of migration towards an international destination |
+| [Registry of Open Data on AWS](https://registry.opendata.aws/) | A bunch of high-quality scientific datasets, many geospatial in nature | 
