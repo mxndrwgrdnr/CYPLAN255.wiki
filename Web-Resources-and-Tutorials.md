@@ -17,6 +17,8 @@
 * https://spatialreference.org/ - Find your projections here.
 
 ## Geospatial Data Analysis/Spatial Analysis
+### Command-line tools
+* https://gdal.org/ - Data translation library for handling spatial transformations between data types, spatial reference systems, etc.
 ### With Python
 * https://geopandas.org/en/stable/ - Work with geo-data from the comfort of the Pandas API
 * http://pysal.org/pysal/index.html - Traditional spatial analysis algorithms implemented in Python
