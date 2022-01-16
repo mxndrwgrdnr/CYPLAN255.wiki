@@ -2,7 +2,7 @@
 
 ## Git + Github
 
-## Python
+## Python Basics
 
 ## Python for Data Analysis
 
@@ -16,7 +16,11 @@
 * https://mapschool.io/ - Short and sweet intro to some of the most important concepts in GIS, cartography, and maps.
 * https://spatialreference.org/ - Find your projections here.
 
-## Spatial Analysis
+## Geospatial Data Analysis/Spatial Analysis
+### With Python
+* https://geopandas.org/en/stable/ - Work with geo-data from the comfort of the Pandas API
+* http://pysal.org/pysal/index.html - Traditional spatial analysis algorithms implemented in Python
+* https://geographicdata.science/book/intro.html - A whole e-book dedicated to the subject by the creators of PySAL
 
 ## Mapping Tools
 * https://geonetworks.github.io/ - A collection of visualization techniques for geospatial network data. 
