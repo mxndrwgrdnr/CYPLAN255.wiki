@@ -6,3 +6,4 @@ Examples of relevant projects, data visualizations, analyses related to the topi
 |[Arizona OpenGIS Initiative for Deceased Migrants](https://humaneborders.info/app/map.asp) | Searchable, interactive maps of migrant deaths along the Arizona/Mexico border | 
 | [Mapping Policy Violence](https://mappingpoliceviolence.org/) | Database, dashboards, and interactive map of incidents of policy violence in the United States |
 | [Ellis Act Eviction Map](http://www.antievictionmappingproject.net/ellis.html) | Anti-Eviction Mapping Project produced map showing Ellis Act evictions in San Francisco over time |
+| [Police, Traffic Stops, and Race](https://towardsdatascience.com/police-traffic-stops-data-and-race-c37c36a8ac43) | A blog post detailing an excellent use case of traffic stop data from the [Stanford Open Policing Project database](https://openpolicing.stanford.edu/data/) | 
