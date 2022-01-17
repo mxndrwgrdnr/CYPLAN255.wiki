@@ -31,7 +31,7 @@
 * http://geojson.io - Preview/edit geojson in the browser!
 
 ## Data Ethics
-* https://ethics.fast.ai/
+* https://ethics.fast.ai/ - Fantastic e-course with notes, video lectures, and reading materials on a broad range of topics related to data misuse, privacy, and ethics.
 * https://afraenkel.github.io/fairness-book/ - Amazing, free e-book to accompany the UCSD Data Science course, "Fairness and Algorithmic Decision Making".
 
 ## Other lists like this one
