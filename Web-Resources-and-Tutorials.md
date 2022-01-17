@@ -3,6 +3,7 @@
 ## Git + Github
 
 ## Python Basics
+* https://janakiev.com/blog/jupyter-virtual-envs/ - Guide to managing Python environments with an emphasis on IPython/Jupyter notebooks.
 
 ## Python for Data Analysis
 
