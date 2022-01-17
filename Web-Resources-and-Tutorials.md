@@ -31,6 +31,7 @@
 
 ## Data Ethics
 * https://ethics.fast.ai/
+* https://afraenkel.github.io/fairness-book/ - Amazing, free e-book to accompany the UCSD Data Science course, "Fairness and Algorithmic Decision Making".
 
 ## Other lists like this one
 * https://github.com/tolomaps/resources
