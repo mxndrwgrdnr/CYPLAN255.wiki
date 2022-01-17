@@ -6,7 +6,7 @@
 
 ## Python for Data Analysis
 
-## Data Visualization (not maps)
+## Data Visualization (non-geo)
 ### Charts types and graphs
 * http://tinlizzie.org/histograms/ - There's more to histograms than you might think, and this is a great explainer.
 ### Design, color, etc.
