@@ -14,6 +14,7 @@
 
 ## GIS + Cartography
 * https://mapschool.io/ - Short and sweet intro to some of the most important concepts in GIS, cartography, and maps.
+* https://www.axismaps.com/guide - Another excellent, comprehensive, slightly more opinionated guide to the fundamentals of mapping.
 * https://spatialreference.org/ - Find your projections here.
 
 ## Geospatial Data Analysis/Spatial Analysis
