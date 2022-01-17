@@ -8,3 +8,4 @@
 | [Uber Movement](https://movement.uber.com/?lang=en-US) | Download | Aggregate O/D trajectory data from rides on Uber |
 | [Migrant Deaths](https://missingmigrants.iom.int/data) | Download | Incidents involving migrants, including refugees and asylum-seekers, who have died or gone missing in the process of migration towards an international destination |
 | [Registry of Open Data on AWS](https://registry.opendata.aws/) | Repository | A bunch of high-quality scientific datasets, many geospatial in nature | 
+| [Home Mortgage Disclosure Act (HMDA) Data](https://ffiec.cfpb.gov/data-browser/) | Download, API | Comprehensive, federally managed database of every mortgage issued in the United States since 1970 |
