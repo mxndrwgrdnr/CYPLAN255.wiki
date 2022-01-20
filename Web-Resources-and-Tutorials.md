@@ -5,7 +5,9 @@
 ## Python Basics
 * https://janakiev.com/blog/jupyter-virtual-envs/ - Guide to managing Python environments with an emphasis on IPython/Jupyter notebooks.
 
-## Python for Data Analysis
+## Python for Data Analysis, Data Science
+* https://github.com/wesm/pydata-book - All the notebooks associated with Wes McKinney's Python for Data Analysis book.
+* [Big Data for Social Science](https://textbook.coleridgeinitiative.org/) - Excellent soup-to-nuts applied data science e-book geared towards social scientists/economists. Kind of like this course except less geo and more "big data".
 
 ## Data Visualization (non-geo)
 ### Charts types and graphs
