@@ -1,4 +1,4 @@
-Examples of relevant projects, data visualizations, analyses related to the topics covered in this class
+Examples of relevant projects, papers, data visualizations, analyses related to the topics covered in this class
 
 | Name (link) | Description |
 |:---|:---|
@@ -8,3 +8,4 @@ Examples of relevant projects, data visualizations, analyses related to the topi
 | [Ellis Act Eviction Map](http://www.antievictionmappingproject.net/ellis.html) | Anti-Eviction Mapping Project produced map showing Ellis Act evictions in San Francisco over time |
 | [Police, Traffic Stops, and Race](https://towardsdatascience.com/police-traffic-stops-data-and-race-c37c36a8ac43) | A blog post detailing an excellent use case of traffic stop data from the [Stanford Open Policing Project database](https://openpolicing.stanford.edu/data/) | 
 | [Distressed Community Index Map](https://eig.org/dci/interactive-map) | Interactive map and dashboard to explore Distressed Community Index data |
+| [Predictive Modeling for Public Health: Preventing Childhood Lead Poisoning by Potash, E, et al. KDD 2015.](http://www.dssgfellowship.org/wp-content/uploads/2016/01/p2039-potash.pdf) | One of the most salient examples of how data science methods can be used to improve health outcomes in cities. |
