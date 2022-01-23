@@ -1,6 +1,7 @@
 ## Command Line Basics
 
 ## Git + Github
+* [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub - Full e-book covering everything you will ever need to know about Git and then some.
 
 ## Python Basics
 * https://janakiev.com/blog/jupyter-virtual-envs/ - Guide to managing Python environments with an emphasis on IPython/Jupyter notebooks.
