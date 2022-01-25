@@ -18,5 +18,6 @@
 | [USDA Food Access Research Atlas](https://www.ers.usda.gov/data-products/food-access-research-atlas/) | Download | US Department of Agriculture, Food Access. |
 | [EPI EnviroAtlas](https://www.epa.gov/enviroatlas) | Download | An EPA site for access data at the intersection of environment, conservation, and human health.|
 | [MTC Open Data](https://opendata.mtc.ca.gov/) | Download | Metropolitan Transportation Commission for the Bay area.|
-|[Federal Mortgage]](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-| Open Data Portals:  <ul><li>[Boston](https://data.boston.gov/) </li><li>[San Francisco](https://datasf.org/opendata/) </li><li>[San Mateo](https://data.smcgov.org/browse/)</li></ul> | API, Download | Large amounts of data from cities. |
+| [NOAA, Climate Data](https://www.ncdc.noaa.gov/cdo-web/datasets) | API, Download | Open access to hourly, daily, monthly climate data that can drill down to a specific zip code.|
+|[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
+| Open Data Portals:  <ul><li>[Boston](https://data.boston.gov/) </li><li>[California](https://data.ca.gov/dataset) </li><li>[San Francisco](https://datasf.org/opendata/) </li><li>[San Mateo](https://data.smcgov.org/browse/) </li><li>[USA](https://www.data.gov/)</li></ul> | API, Download | Large amounts of data from cities. |
