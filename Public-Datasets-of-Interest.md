@@ -13,6 +13,8 @@
 |[Citibike System Data](https://ride.citibikenyc.com/system-data) | Download | Trip data information on New York City’s bike sharing system. Data contains information like who is riding, how far, where, and for how long and may reveal important travel pattern |
 | [Vision Zero Safety Data](https://opendata.dc.gov/datasets/DCGIS::vision-zero-safety/explore?location=38.903944%2C-77.030321%2C14.97) | Download | Contains data from a crowdsourced web-based application where users (cyclist, drivers, and pedestrians) report on perceived road dangers that are not typically captured with accident reports. Dangers reported include jaywalking, not enough time to cross, failure to stop for pedestrians, etc |
 | [Transport for London](https://tfl.gov.uk/info-for/open-data-users/) | API, Download | Large amounts of data from London’s transportation authority, Transport for London. It includes static and dynamic (real-time) data on various modes of transportation such as bus (stops, arrival times), subway, cycling (infrastructure, routes), walking |
-| City Open Data Portals:  
+| City Open Data Portals:  <ul><li>item1</li><li>item2</li></ul> | API, Download | Large amounts of data from cities. |
+
+
 - [San Francisco](https://datasf.org/opendata/)  
-- [San Mateo](https://data.smcgov.org/browse/) | API, Download | Large amounts of data from cities. |
+- [San Mateo](https://data.smcgov.org/browse/)
