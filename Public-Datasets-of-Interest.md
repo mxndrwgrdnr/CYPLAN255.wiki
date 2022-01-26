@@ -12,6 +12,7 @@
 | [Open Policing Project Traffic Stops](https://openpolicing.stanford.edu/data/) | Download | Millions of nationwide traffic stop incidents collected by the Stanford Open Policing Project |
 |[Citibike System Data](https://ride.citibikenyc.com/system-data) | Download | Trip data information on New York City’s bike sharing system. Data contains information like who is riding, how far, where, and for how long and may reveal important travel pattern |
 |[Bay Area Bikeshare Data](https://www.lyft.com/bikes/bay-wheels/system-data) | Download |  Lyft publishes information on Bay Wheels, which is the Bay area bike share system. This website includes trip history data and real time data. |
+|[Capital Bikeshare System ](https://www.capitalbikeshare.com/system-data) | Download | Provides detailed trip-level micro-mobility data. This may be of interest to the topics of transportation, micro-mobility, and sustainable transportation.|
 | [Vision Zero Safety Data](https://opendata.dc.gov/datasets/DCGIS::vision-zero-safety/explore?location=38.903944%2C-77.030321%2C14.97) | Download | Contains data from a crowdsourced web-based application where users (cyclist, drivers, and pedestrians) report on perceived road dangers that are not typically captured with accident reports.|
 | [Transport for London](https://tfl.gov.uk/info-for/open-data-users/) | API, Download | Large amounts of data from London’s transportation authority, Transport for London. It includes static and dynamic (real-time) data on various modes of transportation. |
 | [U.S. Department of Housing and Urban Development](https://hudgis-hud.opendata.arcgis.com/) | Download | Housing and community data, particularly for development, grant, and safety use. |
@@ -32,21 +33,16 @@
 |[Global Railways](https://data.world/adamhelsinger/global-railways) | Download | This dataset shows you all global railways that there are in the world. This is related to transportation. One could pick a sepecific country or do some mass analysis.|
 |[YELP](https://www.yelp.com/dataset) | API, Download | The datasets includes millions of reviews, photos, and searches in Yelp. It can help to analyze the consumption habit and consumption tendency of the city.|
 |[CA Lands](https://www.calands.org/) | Download | This is a GIS datasets depicting lands that are protected for open space purposes. It helps to protect open space since the cities in CA is still expanding. And it also helps to keep the diversity of open space..|
-
 |[Cal-Adapt](https://cal-adapt.org/data/)| API, Download | Contains statewide climate data in a variety of formats. Among others, it includes datasets related to sea level rise, drought, wildfires, and temperature.|
-
 |[National Center for Education Statistics/Integrated Postsecondary Education Data System](https://nces.ed.gov/ipeds/datacenter/DataFiles.aspx?gotoReportId=7&fromIpeds=true) | Download | The U.S. Department of Education releases data about colleges and universities, including enrollment, institutional characteristics, student aid and debt levels, graduation rates, and other topics.|
-
 |[FEMA](https://ffiec.cfpb.gov/data-publication/) | Download | Aggregated information about renters (there is a separate one for owners) who apply for assistance through FEMA's Individuals and Households Program (IHP), which provides financial and direct services to eligible people affected by a disaster, who have uninsured or underinsured necessary expenses and serious needs.|
-
+|[COVID Mobility Works](https://www.covidmobilityworks.org/) | Download | This website collects links to all projects related to mobility during COVID. Particularly changes to streets that have helped address public health concerns in the past two years.|
+|[Oakland Food Systems](https://www.google.com/maps/d/viewer?msa=0&mid=1aX4u5Ud8LJoEzytJ_X3rurJlVyM&ll=37.806594130364786%2C-122.29332000000002&z=11) | Download | Locations of community gardens, farmers markets, and co-ops that help alleviate food injustice in Oaklands food desert.|
+|[National Household Travel Survey](https://nhts.ornl.gov/download.shtml) | Download | This dataset can help us understand why people travel by the modes that they do. Although survey data, it is very in depth with individual and household responses.|
+|[CA Traffic Census](https://dot.ca.gov/programs/traffic-operations/census) | Download | This dataset can help us understand total throughput on state routes. Although it may not show capacity, it could be merged with other datasets to show how much different roads are used.|
+|[Open Mobility Data](https://transitfeeds.com/) | Download | Open Mobility Data provides transit data from around the world. This may be of interest to topics in transportation and public transportation.|
+|[Berkeley TIMS](https://tims.berkeley.edu/) | Download | Provides geo-coded data on all injury traffic collisions within California. This may be of interest to topics in traffic safety.|
 |[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-
 |[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-
 |[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-
-|[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-
-|[Federal Mortgage](https://ffiec.cfpb.gov/data-publication/) | Download | Data on home mortgages from the Consumer Financial Protection Bureau.|
-
-| Open Data Portals:  <ul><li>[Boston](https://data.boston.gov/) </li><li>[California](https://data.ca.gov/dataset) </li><li>[San Francisco](https://datasf.org/opendata/) </li><li>[San Mateo](https://data.smcgov.org/browse/) </li><li>[USA](https://www.data.gov/)</li></ul> | API, Download | Large amounts of data from cities. |
+| Open Data Portals:  <ul><li>[Boston](https://data.boston.gov/) </li><li>[California](https://data.ca.gov/dataset) </li><li>[Chicago](https://data.cityofchicago.org/) </li><li>[San Francisco](https://datasf.org/opendata/) </li><li>[San Mateo](https://data.smcgov.org/browse/) </li><li>[USA](https://www.data.gov/)</li></ul> | API, Download | Large amounts of data from cities. |
