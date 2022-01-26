@@ -4,7 +4,7 @@ Examples of relevant projects, papers, data visualizations, analyses related to 
 |:---|:---|
 |[Home Fire Risk Map](http://home-fire-risk.github.io/smoke_alarm_map/#about) | Mapping fire risk across the US based on open data from the American Red Cross and the Census Bureau | 
 |[Arizona OpenGIS Initiative for Deceased Migrants](https://humaneborders.info/app/map.asp) | Searchable, interactive maps of migrant deaths along the Arizona/Mexico border | 
-| [Mapping Policy Violence](https://mappingpoliceviolence.org/) | Database, dashboards, and interactive map of incidents of policy violence in the United States |
+| [Mapping Police Violence](https://mappingpoliceviolence.org/) | Database, dashboards, and interactive map of incidents of policy violence in the United States |
 | [Ellis Act Eviction Map](http://www.antievictionmappingproject.net/ellis.html) | Anti-Eviction Mapping Project produced map showing Ellis Act evictions in San Francisco over time |
 | [Police, Traffic Stops, and Race](https://towardsdatascience.com/police-traffic-stops-data-and-race-c37c36a8ac43) | A blog post detailing an excellent use case of traffic stop data from the [Stanford Open Policing Project database](https://openpolicing.stanford.edu/data/) | 
 | [Distressed Community Index Map](https://eig.org/dci/interactive-map) | Interactive map and dashboard to explore Distressed Community Index data |
