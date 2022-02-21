@@ -38,5 +38,14 @@
 * https://ethics.fast.ai/ - Fantastic e-course with notes, video lectures, and reading materials on a broad range of topics related to data misuse, privacy, and ethics.
 * https://afraenkel.github.io/fairness-book/ - Amazing, free e-book to accompany the UCSD Data Science course, "Fairness and Algorithmic Decision Making".
 
+## Listservs, Newsletters, Job Boards, and Twitter Accounts
+* [Geoawesomeness Newsletter](https://geoawesomeness.com/geoawesomeness-newsletter/)
+* [Geospatial Jobs](https://geospatial.substack.com/archive)
+* [Mobility Jobs](https://mobilityjobs.com/)
+* [Future of Transportation Newsletter](https://www.trucks.vc/newsletter)
+* [Zephyr Foundation Job Board](https://zephyrtransport.org/opportunities/)
+* [GIS Jobs Clearinghouse](https://www.gjc.org/)
+* [Awesome Geospatial Companies](https://github.com/chrieke/awesome-geospatial-companies)
+
 ## Other lists like this one
 * https://github.com/tolomaps/resources
