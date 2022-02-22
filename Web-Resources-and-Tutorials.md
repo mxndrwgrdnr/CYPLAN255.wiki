@@ -38,20 +38,23 @@
 * https://ethics.fast.ai/ - Fantastic e-course with notes, video lectures, and reading materials on a broad range of topics related to data misuse, privacy, and ethics.
 * https://afraenkel.github.io/fairness-book/ - Amazing, free e-book to accompany the UCSD Data Science course, "Fairness and Algorithmic Decision Making".
 
-## Listservs, Newsletters, Job Boards, and Twitter Accounts
+## Things you can follow:
+### Newsletters
 * [Geoawesomeness Newsletter](https://geoawesomeness.com/geoawesomeness-newsletter/)
+* [Future of Transportation Newsletter](https://www.trucks.vc/newsletter)
+* [Spatial Awareness Newsletter](https://spatialawareness.io/newsletter/) -- Not sure if this is still in operation but the archive is still worth browsing through.
+### Job Boards
 * [Geospatial Jobs](https://geospatial.substack.com/archive)
 * [Mobility Jobs](https://mobilityjobs.com/)
-* [Future of Transportation Newsletter](https://www.trucks.vc/newsletter)
 * [Zephyr Foundation Job Board](https://zephyrtransport.org/opportunities/)
 * [GIS Jobs Clearinghouse](https://www.gjc.org/)
 * [Awesome Geospatial Companies](https://github.com/chrieke/awesome-geospatial-companies)
-* [Spatial Awareness Newsletter](https://spatialawareness.io/newsletter/) -- Not sure if this is still in operation but the archive is still worth browsing through.
-* Twitter Profiles (as of Feb 2022):
-   - Jobs
+* 
+### Twitter Profiles (as of Feb 2022):
+#### Jobs
       - https://twitter.com/NewDataSciJobs
       - https://twitter.com/JoyBonaguro (always posts good civic tech jobs)
-   - Companies/Organizations
+#### Companies/Organizations
       - Env/Conservation/Sustainability
          - https://twitter.com/SaloSciences
          - https://twitter.com/openscapes
