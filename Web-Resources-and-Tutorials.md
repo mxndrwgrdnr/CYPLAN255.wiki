@@ -49,7 +49,6 @@
 * [Zephyr Foundation Job Board](https://zephyrtransport.org/opportunities/)
 * [GIS Jobs Clearinghouse](https://www.gjc.org/)
 * [Awesome Geospatial Companies](https://github.com/chrieke/awesome-geospatial-companies)
-* 
 ### Twitter Profiles (as of Feb 2022):
 This is not meant to be comprehensive and will probably not be kept up-to-date. Categorization is probably inaccurate as well. Submit an issue if you're mad.
 #### Jobs
