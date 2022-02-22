@@ -43,6 +43,7 @@
 * [Geoawesomeness Newsletter](https://geoawesomeness.com/geoawesomeness-newsletter/)
 * [Future of Transportation Newsletter](https://www.trucks.vc/newsletter)
 * [Spatial Awareness Newsletter](https://spatialawareness.io/newsletter/) -- Not sure if this is still in operation but the archive is still worth browsing through.
+* [Urban Mobility Weekly](https://mailchi.mp/58395d4d91a4/subscribe-urban-mobility-weekly)
 ### Job Boards
 * [Geospatial Jobs](https://geospatial.substack.com/archive)
 * [Mobility Jobs](https://mobilityjobs.com/)
