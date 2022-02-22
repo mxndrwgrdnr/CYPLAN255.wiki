@@ -136,8 +136,8 @@
          - https://twitter.com/UrsaSpace
          - https://twitter.com/datamermaid
          - https://twitter.com/pcigeomatics
-   - People/Individuals
-      - Academics
+#### People/Individuals
+- Academics
          - https://twitter.com/shannonmattern
          - https://twitter.com/5harad
          - https://twitter.com/AttohKafui
