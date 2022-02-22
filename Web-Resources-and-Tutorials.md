@@ -51,10 +51,6 @@
    - Jobs
       - https://twitter.com/NewDataSciJobs
    - Companies/Organizations
-      - Space/Satellite Imagery/Remote Sensing/Ag-tech
-         - https://twitter.com/capellaspace
-         - https://twitter.com/UrsaSpace
-         - https://twitter.com/datamermaid
       - Env/Conservation/Sustainability
          - https://twitter.com/SaloSciences
          - https://twitter.com/openscapes
@@ -69,9 +65,16 @@
          - https://twitter.com/citizenlab
          - https://twitter.com/SunFoundation
          - https://twitter.com/TECollab
-      - Gov't
+      - Gov't/Policy/Advocacy
          - https://twitter.com/DataSF
          - https://twitter.com/CaliforniaODI
+         - https://twitter.com/dismobility
+         - https://twitter.com/jainfamilyinst
+         - https://twitter.com/InvestinPlace
+         - https://twitter.com/DemocracyFund
+         - https://twitter.com/SmartGrowthUSA
+         - https://twitter.com/completestreets
+
       - Data (Science) for Good
          - https://twitter.com/LacunaFund
          - https://twitter.com/Data4BlackLives
@@ -84,29 +87,45 @@
       - Transit/Mobility
          - https://twitter.com/VectoIQ
          - https://twitter.com/transprtfoundry
+         - https://twitter.com/Hilgard_Analyt
+         - https://twitter.com/OurStreetsApp
+         - https://twitter.com/NUMOalliance
+         - https://twitter.com/T4America
+         - https://twitter.com/EnoTrans
       - Digital Agencies
          - https://twitter.com/exygy
          - https://twitter.com/projectsbyif
          - https://twitter.com/earthrisemedia
       - Research/Academia
          - https://twitter.com/datasociety
+         - https://twitter.com/TAL_UofT
+         - https://twitter.com/miurbanchicago
       - Geospatial Tech
          - https://twitter.com/GdalOrg
          - https://twitter.com/grid3global
+         - https://twitter.com/MapTiler
+         - https://twitter.com/Koordinates
+         - https://twitter.com/capellaspace
+         - https://twitter.com/UrsaSpace
+         - https://twitter.com/datamermaid
+         - https://twitter.com/pcigeomatics
    - People/Individuals
       - Academics
          - https://twitter.com/shannonmattern
          - https://twitter.com/5harad
       - Gov't/Planners
+         - https://twitter.com/multimodalshrty
       - Wonks
+         - https://twitter.com/akronisticlotor
       - Actually Chill Data (Science) People
          - https://twitter.com/chrisalbon
          - https://twitter.com/robinson_es
          - https://twitter.com/math_rachel
          - https://twitter.com/forestgregg
-      - Data Journalists
+      - Journalists
          - https://twitter.com/eads
          - https://twitter.com/wallacetim
+         - https://twitter.com/IngaSaffron
       - Data Viz/Art/GIFs
          - https://twitter.com/jn3008
          - https://twitter.com/philogb
