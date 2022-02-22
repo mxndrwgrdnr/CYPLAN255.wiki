@@ -152,22 +152,21 @@
          - https://twitter.com/schmangee
          - https://twitter.com/JohnMuyskens
          - https://twitter.com/A_L
-      - Wonks/Overly-Engaged Citizens
+         - https://twitter.com/alon_levy
+         - https://twitter.com/awalkerinLA
          - https://twitter.com/eads
          - https://twitter.com/IngaSaffron
          - https://twitter.com/sahrasulaiman
          - https://twitter.com/chrisgossmann
+         - https://twitter.com/jenny_schuetz
+         - https://twitter.com/DavidZipper
+         - https://twitter.com/kristoncapps
+      - Wonks/Activists/Overly Engaged Citizens
          - https://twitter.com/akronisticlotor
          - https://twitter.com/alfred_twu
-         - https://twitter.com/jenny_schuetz
          - https://twitter.com/nicoleamurray
          - https://twitter.com/_KennyUong_
-         - https://twitter.com/DavidZipper
          - https://twitter.com/chrisarvinsf
-
-         - https://twitter.com/kristoncapps
-         - https://twitter.com/alon_levy
-         - https://twitter.com/awalkerinLA
       - Actually Chill Data (Science) People
          - https://twitter.com/chrisalbon
          - https://twitter.com/robinson_es
