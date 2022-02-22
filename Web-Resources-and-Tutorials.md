@@ -50,12 +50,12 @@
 * Twitter Profiles (as of Feb 2022):
    - Jobs
       - https://twitter.com/NewDataSciJobs
+      - https://twitter.com/JoyBonaguro (always posts good civic tech jobs)
    - Companies/Organizations
       - Env/Conservation/Sustainability
          - https://twitter.com/SaloSciences
          - https://twitter.com/openscapes
       - Civic Tech
-         - https://www.theworks.la/
          - https://twitter.com/CityInnovate
          - https://twitter.com/AdHocTeam
          - https://twitter.com/18F
@@ -74,7 +74,11 @@
          - https://twitter.com/DemocracyFund
          - https://twitter.com/SmartGrowthUSA
          - https://twitter.com/completestreets
-
+         - https://twitter.com/McHargCenter
+         - https://twitter.com/eb4everyone
+         - https://twitter.com/UCBDisplacement
+         - https://twitter.com/CACommBuilders
+         - https://twitter.com/ITDP_HQ
       - Data (Science) for Good
          - https://twitter.com/LacunaFund
          - https://twitter.com/Data4BlackLives
@@ -84,6 +88,7 @@
          - https://twitter.com/DataMadeCo
          - https://twitter.com/hotosm
          - https://twitter.com/Periscopic
+         - https://twitter.com/WorldPopProject
       - Transit/Mobility
          - https://twitter.com/VectoIQ
          - https://twitter.com/transprtfoundry
@@ -92,14 +97,29 @@
          - https://twitter.com/NUMOalliance
          - https://twitter.com/T4America
          - https://twitter.com/EnoTrans
+         - https://twitter.com/transittechlab
+         - https://twitter.com/MobilityDataIO
+         - https://twitter.com/sharedstreetsio
+         - https://twitter.com/interline_io
+         - https://twitter.com/populus_ai
+         - https://twitter.com/zobatech
+         - https://twitter.com/TransitCenter
+         - https://twitter.com/SharedUseCntr
       - Digital Agencies
          - https://twitter.com/exygy
          - https://twitter.com/projectsbyif
          - https://twitter.com/earthrisemedia
+         - https://twitter.com/CivicMakers
       - Research/Academia
          - https://twitter.com/datasociety
          - https://twitter.com/TAL_UofT
          - https://twitter.com/miurbanchicago
+         - https://twitter.com/UMNAccOb
+         - https://twitter.com/BerkeleyITS
+         - https://twitter.com/MobilityLabTeam
+      - Urban Tech
+         - https://twitter.com/numina
+         - https://twitter.com/urbanxaccel
       - Geospatial Tech
          - https://twitter.com/GdalOrg
          - https://twitter.com/grid3global
@@ -113,25 +133,40 @@
       - Academics
          - https://twitter.com/shannonmattern
          - https://twitter.com/5harad
+         - https://twitter.com/AttohKafui
       - Gov't/Planners
          - https://twitter.com/multimodalshrty
-      - Wonks
+         - https://twitter.com/katempenn
+         - https://twitter.com/humantransit
+      - Journalists/Wonks/Overly-Engaged Citizens
+         - https://twitter.com/eads
+         - https://twitter.com/wallacetim
+         - https://twitter.com/IngaSaffron
+         - https://twitter.com/sahrasulaiman
+         - https://twitter.com/chrisgossmann
+         - https://twitter.com/ConorDougherty
          - https://twitter.com/akronisticlotor
+         - https://twitter.com/alfred_twu
+         - https://twitter.com/jenny_schuetz
+         - https://twitter.com/nicoleamurray
+         - https://twitter.com/_KennyUong_
+         - https://twitter.com/DavidZipper
+         - https://twitter.com/chrisarvinsf
       - Actually Chill Data (Science) People
          - https://twitter.com/chrisalbon
          - https://twitter.com/robinson_es
          - https://twitter.com/math_rachel
          - https://twitter.com/forestgregg
-      - Journalists
-         - https://twitter.com/eads
-         - https://twitter.com/wallacetim
-         - https://twitter.com/IngaSaffron
+         - https://twitter.com/dataandpolitics
+         - https://twitter.com/tony_damiano
       - Data Viz/Art/GIFs
          - https://twitter.com/jn3008
          - https://twitter.com/philogb
          - https://twitter.com/anvaka
          - https://twitter.com/mbostock
          - https://twitter.com/flowingdata
+      - Urbanism/Transit
+         - https://twitter.com/BethOsborneT4A
 
 ## Other lists like this one
 * https://github.com/tolomaps/resources
