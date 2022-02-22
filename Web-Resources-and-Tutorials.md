@@ -46,6 +46,73 @@
 * [Zephyr Foundation Job Board](https://zephyrtransport.org/opportunities/)
 * [GIS Jobs Clearinghouse](https://www.gjc.org/)
 * [Awesome Geospatial Companies](https://github.com/chrieke/awesome-geospatial-companies)
+* [Spatial Awareness Newsletter](https://spatialawareness.io/newsletter/) -- Not sure if this is still in operation but the archive is still worth browsing through.
+* Twitter Profiles (as of Feb 2022):
+   - Jobs
+      - https://twitter.com/NewDataSciJobs
+   - Companies/Organizations
+      - Space/Satellite Imagery/Remote Sensing/Ag-tech
+         - https://twitter.com/capellaspace
+         - https://twitter.com/UrsaSpace
+         - https://twitter.com/datamermaid
+      - Env/Conservation/Sustainability
+         - https://twitter.com/SaloSciences
+         - https://twitter.com/openscapes
+      - Civic Tech
+         - https://www.theworks.la/
+         - https://twitter.com/CityInnovate
+         - https://twitter.com/AdHocTeam
+         - https://twitter.com/18F
+         - https://twitter.com/DataProgress
+         - https://twitter.com/USDResponse
+         - https://twitter.com/townhallpledge
+         - https://twitter.com/citizenlab
+         - https://twitter.com/SunFoundation
+         - https://twitter.com/TECollab
+      - Gov't
+         - https://twitter.com/DataSF
+         - https://twitter.com/CaliforniaODI
+      - Data (Science) for Good
+         - https://twitter.com/LacunaFund
+         - https://twitter.com/Data4BlackLives
+         - https://twitter.com/enigma_io
+         - https://twitter.com/humdata
+         - https://twitter.com/datascifellows
+         - https://twitter.com/DataMadeCo
+         - https://twitter.com/hotosm
+         - https://twitter.com/Periscopic
+      - Transit/Mobility
+         - https://twitter.com/VectoIQ
+         - https://twitter.com/transprtfoundry
+      - Digital Agencies
+         - https://twitter.com/exygy
+         - https://twitter.com/projectsbyif
+         - https://twitter.com/earthrisemedia
+      - Research/Academia
+         - https://twitter.com/datasociety
+      - Geospatial Tech
+         - https://twitter.com/GdalOrg
+         - https://twitter.com/grid3global
+   - People/Individuals
+      - Academics
+         - https://twitter.com/shannonmattern
+         - https://twitter.com/5harad
+      - Gov't/Planners
+      - Wonks
+      - Actually Chill Data (Science) People
+         - https://twitter.com/chrisalbon
+         - https://twitter.com/robinson_es
+         - https://twitter.com/math_rachel
+         - https://twitter.com/forestgregg
+      - Data Journalists
+         - https://twitter.com/eads
+         - https://twitter.com/wallacetim
+      - Data Viz/Art/GIFs
+         - https://twitter.com/jn3008
+         - https://twitter.com/philogb
+         - https://twitter.com/anvaka
+         - https://twitter.com/mbostock
+         - https://twitter.com/flowingdata
 
 ## Other lists like this one
 * https://github.com/tolomaps/resources
