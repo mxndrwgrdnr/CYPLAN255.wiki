@@ -86,7 +86,6 @@ This is not meant to be comprehensive and will probably not be kept up-to-date. 
    - https://twitter.com/WRIRossCities
    - https://twitter.com/UrbanInstitute
 - Data (Science) for Good
-   - https://twitter.com/LacunaFund
    - https://twitter.com/Data4BlackLives
    - https://twitter.com/enigma_io
    - https://twitter.com/humdata
@@ -95,6 +94,7 @@ This is not meant to be comprehensive and will probably not be kept up-to-date. 
    - https://twitter.com/hotosm
    - https://twitter.com/Periscopic
    - https://twitter.com/WorldPopProject
+   - https://twitter.com/azavea
 - Transit/Mobility
    - https://twitter.com/VectoIQ
    - https://twitter.com/transprtfoundry
@@ -128,6 +128,7 @@ This is not meant to be comprehensive and will probably not be kept up-to-date. 
 - Urban Tech
    - https://twitter.com/numina
    - https://twitter.com/urbanxaccel
+   - https://twitter.com/LacunaFund
 - Geospatial Tech
    - https://twitter.com/GdalOrg
    - https://twitter.com/grid3global
