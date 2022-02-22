@@ -79,6 +79,8 @@
          - https://twitter.com/UCBDisplacement
          - https://twitter.com/CACommBuilders
          - https://twitter.com/ITDP_HQ
+         - https://twitter.com/WRIRossCities
+         - https://twitter.com/UrbanInstitute
       - Data (Science) for Good
          - https://twitter.com/LacunaFund
          - https://twitter.com/Data4BlackLives
@@ -104,7 +106,9 @@
          - https://twitter.com/populus_ai
          - https://twitter.com/zobatech
          - https://twitter.com/TransitCenter
+         - https://twitter.com/itoworld
          - https://twitter.com/SharedUseCntr
+         - https://twitter.com/TransAlt
       - Digital Agencies
          - https://twitter.com/exygy
          - https://twitter.com/projectsbyif
@@ -134,17 +138,25 @@
          - https://twitter.com/shannonmattern
          - https://twitter.com/5harad
          - https://twitter.com/AttohKafui
+         - https://twitter.com/gboeing
       - Gov't/Planners
          - https://twitter.com/multimodalshrty
          - https://twitter.com/katempenn
          - https://twitter.com/humantransit
-      - Journalists/Wonks/Overly-Engaged Citizens
-         - https://twitter.com/eads
+         - https://twitter.com/mcplanner
+         - https://twitter.com/matthewplan
+      - Journalists/Data Reporters/Graphics
+         - https://twitter.com/kevinschaul
          - https://twitter.com/wallacetim
+         - https://twitter.com/ConorDougherty
+         - https://twitter.com/schmangee
+         - https://twitter.com/JohnMuyskens
+         - https://twitter.com/A_L
+      - Wonks/Overly-Engaged Citizens
+         - https://twitter.com/eads
          - https://twitter.com/IngaSaffron
          - https://twitter.com/sahrasulaiman
          - https://twitter.com/chrisgossmann
-         - https://twitter.com/ConorDougherty
          - https://twitter.com/akronisticlotor
          - https://twitter.com/alfred_twu
          - https://twitter.com/jenny_schuetz
@@ -152,6 +164,10 @@
          - https://twitter.com/_KennyUong_
          - https://twitter.com/DavidZipper
          - https://twitter.com/chrisarvinsf
+
+         - https://twitter.com/kristoncapps
+         - https://twitter.com/alon_levy
+         - https://twitter.com/awalkerinLA
       - Actually Chill Data (Science) People
          - https://twitter.com/chrisalbon
          - https://twitter.com/robinson_es
@@ -159,14 +175,18 @@
          - https://twitter.com/forestgregg
          - https://twitter.com/dataandpolitics
          - https://twitter.com/tony_damiano
+         - https://twitter.com/chris_whong
       - Data Viz/Art/GIFs
          - https://twitter.com/jn3008
          - https://twitter.com/philogb
          - https://twitter.com/anvaka
          - https://twitter.com/mbostock
          - https://twitter.com/flowingdata
-      - Urbanism/Transit
+      - Urbanism/Transit/Tech
          - https://twitter.com/BethOsborneT4A
+         - https://twitter.com/yfreemark
+         - https://twitter.com/cydharrell
+         - https://twitter.com/theworksla
 
 ## Other lists like this one
 * https://github.com/tolomaps/resources
