@@ -1,5 +1,6 @@
 ## Command Line Basics
-
+* [*nix](https://matt.might.net/articles/basic-unix/)
+* [Windows Command Prompt/MSDOS](https://people.uncw.edu/pattersone/121/labs/L1_MSDOS_Primer.pdf)
 ## Git + Github
 * [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub - Full e-book covering everything you will ever need to know about Git and then some.
 
