@@ -3,6 +3,7 @@
 * [Windows Command Prompt/MSDOS](https://people.uncw.edu/pattersone/121/labs/L1_MSDOS_Primer.pdf)
 ## Git + Github
 * [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub - Full e-book covering everything you will ever need to know about Git and then some.
+* [Software Carpentry Git Guide for Novices](https://swcarpentry.github.io/git-novice/)
 
 ## Python Basics
 * https://janakiev.com/blog/jupyter-virtual-envs/ - Guide to managing Python environments with an emphasis on IPython/Jupyter notebooks.
