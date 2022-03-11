@@ -97,3 +97,4 @@
 | [Relative Wealth Index](https://data.humdata.org/dataset/relative-wealth-index) | From "Facebook Data for Good", hosted on the Humanitarian Data Exchange |
 | [Facebook Social Connectedness Index](https://data.humdata.org/dataset/social-connectedness-index) | Hosted on the Humanitarian Data Exchange | 
 | [Historic Air Pollution Levels](https://www.caces.us/data) | At the Census Block Group level! Incredible|
+| [Historic Redlining Maps](https://dsl.richmond.edu/panorama/redlining/#loc=5/38.319/-97.9&text=downloads&adviewer=sidebar) | Geo-referenced and mapped to Census Tracts...Someone did a lot of work to create this incredible resource.|
